@@ -13,7 +13,6 @@ const setActiveTab = (tab: string) => {
 </script>
 
 <template>
-  <RouterLink to="/principles" class="btn btn-sm btn-outline-secondary mb-4"> Back </RouterLink>
   <h1 class="display-5 mb-4">SOLID</h1>
   <p class="lead mb-4">Five design principles for maintainable object-oriented code.</p>
 

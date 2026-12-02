@@ -7,6 +7,7 @@ const options = principlesOptionsData
 
 <template>
   <div class="container py-5">
+    <RouterLink to="/" class="btn btn-sm btn-outline-secondary mb-4"> Back </RouterLink>
     <h1 class="display-5 mb-4">Principles</h1>
     <p class="lead mb-4">Five design principles for maintainable object-oriented code.</p>
     <div class="row g-4">

@@ -20,6 +20,7 @@ const setActiveTab = (tab: string) => {
 
 <template>
   <div class="container py-5">
+    <RouterLink to="/" class="btn btn-sm btn-outline-secondary mb-4"> Back </RouterLink>
     <h1 class="display-5 mb-4">Design Patterns</h1>
     <p class="lead mb-4">Common solutions to recurring design problems in software engineering.</p>
 

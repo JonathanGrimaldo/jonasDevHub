@@ -1,5 +1,6 @@
 <template>
   <div class="container py-5">
+    <RouterLink to="/" class="btn btn-sm btn-outline-secondary mb-4"> Back </RouterLink>
     <h1 class="display-5 mb-4">About</h1>
 
     <div class="row">

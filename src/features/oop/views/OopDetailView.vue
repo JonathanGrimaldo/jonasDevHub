@@ -15,9 +15,7 @@ const ActiveComponent = computed(() => concept.value?.component ?? null)
 
 <template>
   <div class="container py-5">
-    <RouterLink to="/oop" class="btn btn-sm btn-outline-secondary mb-4"
-      >← All OOP concepts</RouterLink
-    >
+    <RouterLink to="/oop" class="btn btn-sm btn-outline-secondary mb-4">Back</RouterLink>
     <component :is="ActiveComponent" v-if="ActiveComponent" />
     <p v-else>Concept not found.</p>
   </div>

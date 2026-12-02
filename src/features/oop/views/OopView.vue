@@ -7,6 +7,7 @@ const options = oopOptionsData
 
 <template>
   <div class="container py-5">
+    <RouterLink to="/" class="btn btn-sm btn-outline-secondary mb-4"> Back </RouterLink>
     <h1 class="display-5 mb-4">OOP</h1>
     <p class="lead mb-4">Object-Oriented Programming — the four pillars and when to use them.</p>
 

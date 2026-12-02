@@ -11,6 +11,7 @@ const principle = computed(() => principlesOptionsData.find((p) => p.route.inclu
 
 <template>
   <div class="container py-5">
+    <RouterLink to="/principles" class="btn btn-sm btn-outline-secondary mb-4"> Back </RouterLink>
     <component :is="principle.component" v-if="principle" />
     <p v-else>Principle not found.</p>
   </div>
