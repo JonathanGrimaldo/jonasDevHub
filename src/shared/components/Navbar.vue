@@ -24,6 +24,24 @@ import { RouterLink } from 'vue-router'
           <li class="nav-item">
             <RouterLink to="/oop" class="nav-link" active-class="active">OOP</RouterLink>
           </li>
+          <!-- <li class="nav-item">
+            <RouterLink to="/dsa" class="nav-link" active-class="active">DSA</RouterLink>
+          </li>
+          <li class="nav-item">
+            <RouterLink to="/databases" class="nav-link" active-class="active"
+              >Databases</RouterLink
+            >
+          </li>
+          <li class="nav-item">
+            <RouterLink to="/architecture" class="nav-link" active-class="active"
+              >Architecture</RouterLink
+            >
+          </li>
+          <li class="nav-item">
+            <RouterLink to="/anti-patterns" class="nav-link" active-class="active"
+              >Anti Patterns</RouterLink
+            >
+          </li> -->
           <li class="nav-item">
             <RouterLink to="/about" class="nav-link" active-class="active">About</RouterLink>
           </li>
